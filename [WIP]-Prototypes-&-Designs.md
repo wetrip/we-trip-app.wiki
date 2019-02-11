@@ -7,18 +7,48 @@ We collected designs from multiple sources. We are going to use this UI/UX layou
 
 ## Splash Screen
 
+***
+
 ## On-boarding
 
-## Feed - Points of Interest
+***
 
-### Details - Point of Interest
+## Feed
+
+### List
+
+### Map
+
+### Filters
+
+### Details
+
+***
 
 ## Routes
 
+### List
+
+### Map
+
+### Filters
+
+### Details
+
+***
+
 ## Photo Mode
 
-### Photo Mode Details
+### List
+
+### Details
+
+### Filters
+
+***
 
 ## QR Code
+
+***
 
 ## Settings
